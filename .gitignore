@@ -1,0 +1,11 @@
+# Java/Maven
+target/
+
+# Azure Functions (no subir secretos locales)
+local.settings.json
+
+# IDEs / SO
+*.iml
+.idea/
+.vscode/
+.DS_Store
